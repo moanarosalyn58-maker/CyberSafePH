@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cyber Quiz | CyberSafePH</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><header><a href="index.html" class="logo">🛡️ CyberSafePH</a><button class="menu-toggle" onclick="toggleMenu()">☰</button><nav id="navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="threats.html">Cyber Threats</a><a href="safety-tips.html">Safety Tips</a><a href="cyberbullying.html">Cyberbullying</a><a class="active" href="quiz.html">Quiz</a><a href="contact.html">Contact</a></nav></header>
+<section class="page-banner"><h1>CyberSafePH Knowledge Quiz</h1><p>Challenge yourself and test your cybersecurity knowledge!</p></section>
+<main class="container"><div class="quiz-box">
+<h2 id="question">Question 1</h2><p id="question-text">What should you do with a suspicious link?</p>
+<div id="answers"><button class="answer" onclick="selectAnswer(0, this)">Click it immediately</button><button class="answer" onclick="selectAnswer(1, this)">Verify it before opening</button><button class="answer" onclick="selectAnswer(2, this)">Share it with friends</button></div>
+<p id="feedback"></p><p id="score"></p><button id="next-btn" class="btn" onclick="nextQuestion()" disabled>Next Question →</button>
+</div></main><footer><h3>CyberSafePH</h3><p>© <span class="year"></span> CyberSafePH</p></footer></body></html>
